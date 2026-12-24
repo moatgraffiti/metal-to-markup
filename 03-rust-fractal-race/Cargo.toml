@@ -1,0 +1,14 @@
+[package]
+name = "fractal-race"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.89"
+description = "The Mandelbrot set in Rust and Python, raced"
+license = "MIT"
+publish = false
+
+# Exact versions on purpose: everyone builds the same code. Cargo.lock pins
+# the crates these two depend on, with a checksum for each.
+[dependencies]
+png = "=0.18.1"     # writes PNG files
+rayon = "=1.12.0"   # spreads a loop over every CPU core

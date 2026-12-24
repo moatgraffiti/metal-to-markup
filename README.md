@@ -2,7 +2,7 @@
 
 Small, fun projects in today's most useful programming languages. Each one shows off what its language is *for*.
 
-The tour starts at the hardware itself and works outward to the web: from logic gates, through operating systems and games, to the page in your browser. It has 12 stops, and the first three have reached Version 1 (V1).
+The tour starts at the hardware itself and works outward to the web: from logic gates, through operating systems and games, to the page in your browser. It has 12 stops, and the first four have reached Version 1 (V1).
 
 ![Sandstorm, the C++ project: sand sinking in a lake, a dune, and a wooden tower on fire](02-cpp-sandstorm/docs/demo.png)
 
@@ -17,7 +17,7 @@ The tour starts at the hardware itself and works outward to the web: from logic 
 | 0 | Verilog | Designing chips | [**One Gate**](00-verilog-one-gate/): a 4-bit adder and ALU built from nothing but NAND gates (117 of them), with a carry-ripple light show and waveforms | 🌱 V1 |
 | 1 | C | Operating systems, talking to the kernel | [**shellfish 🐚**](01-c-shellfish/): a tiny Unix shell with an `xray` mode that shows every system call | 🌱 V1 |
 | 2 | C++ | Games, high-performance graphics | [**Sandstorm**](02-cpp-sandstorm/): a falling-sand sandbox (sand, water, stone, fire, wood) that simulates up to a million particles, plus a compiler-optimisation race | 🌱 V1 |
-| 3 | Rust | Speed with memory safety | [**Fractal Race**](03-rust-fractal-race/PROPOSAL.md): render the Mandelbrot set in Rust vs Python and race them | 📝 proposed |
+| 3 | Rust | Speed with memory safety | [**Fractal Race**](03-rust-fractal-race/): the Mandelbrot set drawn in Rust and raced against Python, plus a program Rust refuses to build | 🌱 V1 |
 | 4 | Go | Network services, concurrency | [**Gopher Chat**](04-go-gopher-chat/PROPOSAL.md): a LAN chat server, stress-tested with a 5,000-bot swarm | 📝 proposed |
 | 5 | Swift | Apple platforms (Mac, iPhone) | [**Pocket Pet**](05-swift-pocket-pet/PROPOSAL.md): a virtual pet with shared logic for terminal and SwiftUI | 📝 proposed |
 | 6 | C# | Game engines, Windows apps | [**Coin Dash**](06-csharp-coin-dash/PROPOSAL.md): a 2D arcade game in Godot with "juice toggles" | 📝 proposed |
@@ -48,7 +48,7 @@ Then type `xray`, followed by `ls | wc -l`, to watch the system calls happen. Ev
 
 This is my first public repo, and I'd love to hear from you, whether you're an expert in one of these languages or just starting out. Good places to jump in:
 
-- **The proposals.** Nine projects haven't been started yet, so now is the best time to change the plan. Is there a better way to show off Rust, Go or SQL?
+- **The proposals.** Eight projects haven't been started yet, so now is the best time to change the plan. Is there a better way to show off Go, Swift or SQL?
 - **The working versions.** Is something wrong, unclear, or not how an experienced programmer would do it? What should go into V2?
 - **The explanations.** If a README lost you, tell me where.
 
