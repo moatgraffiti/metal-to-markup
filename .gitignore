@@ -1,0 +1,9 @@
+# Editor and system files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Secrets and personal settings
+.env
+.claude/settings.local.json

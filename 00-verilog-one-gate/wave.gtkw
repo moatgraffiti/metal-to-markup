@@ -1,0 +1,33 @@
+[*] GTKWave save file for One Gate: which wires to show, and how
+[dumpfile] "build/wave.vcd"
+[size] 1700 950
+[sst_width] 220
+[signals_width] 230
+[sst_expanded] 1
+[treeopen] wave_tb.
+@200
+-INPUTS
+@24
+wave_tb.a[3:0]
+wave_tb.b[3:0]
+@200
+-
+-CARRY RIPPLE (right to left)
+@28
+wave_tb.c1
+wave_tb.c2
+wave_tb.c3
+wave_tb.c4
+@200
+-
+-SUM BITS (1s, 2s, 4s, 8s column)
+@28
+wave_tb.s1
+wave_tb.s2
+wave_tb.s4
+wave_tb.s8
+@200
+-
+-ANSWER
+@24
+wave_tb.answer[4:0]
